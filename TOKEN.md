@@ -10,6 +10,12 @@ It now holds no tokens or SOL. This liquidation occurred before the former
 30-day no-sale period ended, following the operator's new instruction to close
 the project. The original launch record and former policy remain below as history.
 
+**Return-address correction, 2026-12-09.** The original funding sender was
+Coinbase Hot Wallet 2, rather than a wallet controlled by the operator. The
+0.149865663 SOL transfer above finalized to that Coinbase address; receipt or
+credit by the operator is unconfirmed. The transfer cannot be forwarded using
+the project wallet's key. Recovery would require Coinbase's cooperation.
+
 **Status: launched on Pump.fun on 2026-11-26.**
 
 | | |
