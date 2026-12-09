@@ -1,5 +1,12 @@
 # Shipwatch
 
+**Retired on 2026-12-09.** The operator has discontinued this version of Shipwatch.
+The observer, website, publishing and deployment automation have been shut down.
+This repository is retained as an archive of the source and token history.
+The creator wallet's token holding was sold and the remaining SOL returned to its
+original funder; the confirmed transactions are recorded in [TOKEN.md](TOKEN.md).
+The descriptions below document the former service.
+
 **Watch what the dev ships.** Shipwatch follows the websites behind Solana tokens and records what changes: page edits, script and stylesheet changes, linked GitHub releases, and outages. Each observation has a timestamp and evidence you can open.
 
 - Site: <https://shipwatch.bwltd.kr>

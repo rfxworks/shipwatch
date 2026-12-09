@@ -1,5 +1,15 @@
 # Shipwatch token
 
+**Retirement and liquidation, 2026-12-09.** The operator discontinued the project
+and instructed liquidation of the creator wallet. All 3,520,918.746848 SHIPWATCH
+tokens were sold in [this confirmed transaction](https://solscan.io/tx/5CvFivEQxrdN7ZpwKqxcGbQvEShhitzKAPUWcgmhpTSJhvsjbCi9nXf9MFjJMe9FKtwLXLPvEG7KkXb3Ru2NyQ62).
+Creator fees were [collected](https://solscan.io/tx/5qZTSo18LQXQRjje1H7ZJEd31LfcxpHGvuikMHAMqrZcoqkAMJ7iwGRYSDke3EkZczhKnaQGYS2hdwYBtdTW3rQG)
+and the empty token account was closed. The wallet then
+[returned 0.149865663 SOL to its original funder](https://solscan.io/tx/QRU25BTbt7A1YXEUmkzFTpCs8c1btTELZjbaCyR6R57167gL1GgTtnCZrrqNq7cpdPa2E6w5MYTXkzDhssA8cMn).
+It now holds no tokens or SOL. This liquidation occurred before the former
+30-day no-sale period ended, following the operator's new instruction to close
+the project. The original launch record and former policy remain below as history.
+
 **Status: launched on Pump.fun on 2026-11-26.**
 
 | | |
@@ -13,9 +23,9 @@
 
 This is the only Shipwatch token. Check the full mint address, not only its first and last characters. The same address is shown at <https://shipwatch.bwltd.kr/verify.html#token>.
 
-## What the team holds
+## Original team holding and policy (historical)
 
-The creator wallet bought **3,520,919 tokens (0.35% of supply)** for 0.1 SOL inside the creation transaction. That is the team's entire holding.
+The creator wallet bought **3,520,919 tokens (0.35% of supply)** for 0.1 SOL inside the creation transaction. This was the team's entire holding; it has now been sold as recorded above.
 
 **Sell policy.** No sales in the first 30 days. Any later sale is announced in this repository before it happens.
 
